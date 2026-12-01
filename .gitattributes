@@ -1,0 +1,9 @@
+# Preserve exact file bytes across operating systems; CHECKSUMS.sha256 hashes these files.
+* -text
+
+# Shell scripts must retain Unix line endings to run on Linux and WSL.
+*.sh text eol=lf
+
+# Recorded archives and figures are binary files.
+*.zip binary
+*.png binary
