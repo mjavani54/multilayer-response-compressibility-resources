@@ -1,0 +1,7 @@
+# Manuscript and Supporting Information handoff
+
+This repository was checked against the earlier author working manuscript and SI. Their Tables I–II and Figures 1–6 align with the recorded numerical summaries included here. A later prose revision of the JMO manuscript (`JMO_Manuscript_Prose_Revised.docx`, SHA-256 `b030e87a2ddaf7d4008b0dbf0f15d4a66c576d01172992ef8c0c757c8902ac61`) retained those figures and tables, the stated numerical qualifications, and the AI-use disclosure. The manuscript and SI are **not** part of this public code/data repository.
+
+The later manuscript still cites the historical v1.1.0 release at [21] and contains the bracketed instruction `[AUTHOR: verify every listed archive and the executable reproduction instructions against the final deposit.]`. Its data-availability statement describes a deposit that has not yet been published. No change of writing style resolves the missing public data release. The current SI has not been re-verified against the later prose revision.
+
+After all nine data parts are published and independently downloaded from the **new** repository's versioned release, update the manuscript and SI data-availability statements with the actual release URL/tag and public verification scope. Replace the old repository citation where it is being used for the present results. Remove the author note only after checking every archive, source record, and set of reproduction instructions. Retain the model limitations and reconstructed-versus-original archive distinctions in `docs/DATA_ASSETS.md`.

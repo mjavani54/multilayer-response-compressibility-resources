@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the public versioned release of this present-study data and code after its assets are published and verified. Earlier calculations use a different response model."
+title: "Response Compressibility and Accuracy-Dependent Learning Requirements for Multilayer Optical Surrogates: Data and Code"
+type: dataset
+authors:
+  - family-names: Javani
+    given-names: Mohammad H.
+repository-code: "https://github.com/mjavani54/multilayer-response-compressibility-resources"
+license: MIT
