@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+local_runs/
+downloaded_data/
+JMO_Data_Assets/
+JMO_New_Run_Data_Bundle.zip
+JMO_New_Run_Data_part_*.zip
